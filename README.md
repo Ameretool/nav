@@ -1,3 +1,4 @@
+cloudflare for Ameretool
 <div align="center">
   <img src="public/icon.png" alt="CF-Navs 项目图标" width="112" height="112">
   <h1>CF-Navs</h1>
